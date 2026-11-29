@@ -1,4 +1,4 @@
-h1 align="center"><strong>LORDPRASHIL</strong></h1>
+#LORDPRASHIL
 Personal website.
 Edit index.html to add your own text, links, projects and updates. The page is a single-file website with its styling and scripts included.
 Run locally
